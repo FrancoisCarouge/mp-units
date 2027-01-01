@@ -105,6 +105,7 @@ intended.
 - **[reach2sayan](https://github.com/reach2sayan)**
 - **[reneparis](https://github.com/reneparis)**
 - **[rothmichaels](https://github.com/rothmichaels)**
+- **[snoopyzak](https://github.com/snoopyzak)**
 - **[sohamroy19](https://github.com/sohamroy19)**
 - **[soheilnasr625](https://github.com/soheilnasr625)**
 - **[surfingtheinanimatesenses](https://github.com/surfingtheinanimatesenses)**
@@ -117,7 +118,7 @@ intended.
 - **[yasamoka](https://github.com/yasamoka)**
 - **[yucoder14](https://github.com/yucoder14)**
 
-_67 people, last updated 2026-12-26._
+_68 people, last updated 2027-01-01._
 
 <!-- CONTRIBUTORS_END -->
 
